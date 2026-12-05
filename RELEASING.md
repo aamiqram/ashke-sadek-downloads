@@ -6,7 +6,7 @@ This repository hosts the public APK builds. The application source stays privat
 
 A maintainer dispatches **Build Android APK** on `main` in the source repository. The signed **Publish signed Android release** workflow then:
 
-1. Publishes `Ashke-Shadek.apk`, `update.json`, and `SHA256SUMS.txt` here as a non-prerelease release tagged `v1.1.<run>-beta`.
+1. Publishes `Ashke-Shadek.apk`, `update.json`, and `SHA256SUMS.txt` here as a non-prerelease release tagged `v1.2.<run>`.
 2. Writes `update.json.apkUrl` against this repository, not the source repository.
 3. Force-pushes the APK and `update.json` to the `update-mirror` branch.
 
@@ -29,7 +29,7 @@ Do not merge it into `main`: the unrelated history is intentional, it keeps the 
 
 If the workflow is unavailable, create the release here by hand:
 
-1. Tag it like the source release, e.g. `v1.1.73-beta`; do **not** mark it pre-release.
+1. Tag it like the source release, e.g. `v1.2.<run>`; do **not** mark it pre-release.
 2. Upload the APK renamed exactly **`Ashke-Shadek.apk`**.
 3. Copy `update.json` from the source release and change only `apkUrl` to
    `https://github.com/aamiqram/ashke-sadek-downloads/releases/download/<tag>/Ashke-Shadek.apk`.
