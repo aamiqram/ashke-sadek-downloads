@@ -7,6 +7,7 @@ Official APK builds of the **এশকে ছাদেক** reader app for গ�
 
 ## Install (Android)
 
+0. On Android 12 or newer, if your installed build is older than 1.2.104, install 1.2.104 or later from the download page first: detecting a newer release can crash those older builds when they post the update notification.
 1. Open the downloaded `Ashke-Shadek.apk` from Chrome → Downloads.
 2. If asked, allow installs for the browser: Settings → Apps → Special access → Install unknown apps → Chrome → Allow.
 3. If Google Play Protect shows a warning, tap **More details → Install without scanning** (some phones show **Install anyway**).
